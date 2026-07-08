@@ -1,0 +1,13 @@
+{
+  "last_run": "2026-07-08T11:28:02.668266Z",
+  "companies_in_seed": 391,
+  "companies_ok": 117,
+  "companies_empty": 15,
+  "companies_fail": 259,
+  "total_positions_tracked": 12454,
+  "new_this_run": 12454,
+  "closed_this_run": 0,
+  "total_matches_open": 84,
+  "new_matches_this_run": 84,
+  "note": "matches recomputed after matcher fix (word-boundary + seniority exclusion); threshold=10"
+}

@@ -1,0 +1,184 @@
+provider,slug,name
+greenhouse,stripe,Stripe
+greenhouse,databricks,Databricks
+greenhouse,gitlab,GitLab
+greenhouse,dropbox,Dropbox
+greenhouse,robinhood,Robinhood
+greenhouse,coinbase,Coinbase
+greenhouse,brex,Brex
+greenhouse,plaid,Plaid
+greenhouse,benchling,Benchling
+greenhouse,airtable,Airtable
+greenhouse,discord,Discord
+greenhouse,reddit,Reddit
+greenhouse,twitch,Twitch
+greenhouse,doordashusa,DoorDash
+greenhouse,instacart,Instacart
+greenhouse,samsara,Samsara
+greenhouse,cloudflare,Cloudflare
+greenhouse,snyk,Snyk
+greenhouse,elastic,Elastic
+greenhouse,confluent,Confluent
+greenhouse,mongodb,MongoDB
+greenhouse,datadog,Datadog
+greenhouse,asana,Asana
+greenhouse,lyft,Lyft
+greenhouse,pinterest,Pinterest
+greenhouse,sofi,SoFi
+greenhouse,affirm,Affirm
+greenhouse,gusto,Gusto
+greenhouse,checkr,Checkr
+greenhouse,flexport,Flexport
+greenhouse,faire,Faire
+greenhouse,anduril,Anduril
+greenhouse,mercury,Mercury
+greenhouse,retool,Retool
+greenhouse,sentry,Sentry
+greenhouse,tenable,Tenable
+greenhouse,hackerone,HackerOne
+greenhouse,crowdstrike,CrowdStrike
+greenhouse,sentinelone,SentinelOne
+greenhouse,rapid7,Rapid7
+greenhouse,okta,Okta
+greenhouse,cybereason,Cybereason
+greenhouse,netskope,Netskope
+greenhouse,abnormalsecurity,Abnormal Security
+greenhouse,huntress,Huntress
+greenhouse,arcticwolf,Arctic Wolf
+greenhouse,sumologic,Sumo Logic
+greenhouse,hashicorp,HashiCorp
+greenhouse,roblox,Roblox
+greenhouse,niantic,Niantic
+greenhouse,figma,Figma
+greenhouse,notion,Notion
+greenhouse,grammarly,Grammarly
+greenhouse,nuro,Nuro
+greenhouse,cruise,Cruise
+greenhouse,waymo,Waymo
+greenhouse,scaleai,Scale AI
+greenhouse,anthropic,Anthropic
+greenhouse,openai,OpenAI
+greenhouse,cohere,Cohere
+greenhouse,huggingface,Hugging Face
+greenhouse,weightsandbiases,Weights & Biases
+greenhouse,runwayml,Runway
+greenhouse,character,Character.AI
+greenhouse,perplexityai,Perplexity
+greenhouse,tecton,Tecton
+greenhouse,verkada,Verkada
+greenhouse,rippling,Rippling
+greenhouse,deel,Deel
+greenhouse,vanta,Vanta
+greenhouse,drata,Drata
+greenhouse,sift,Sift
+greenhouse,persona,Persona
+greenhouse,unit21,Unit21
+greenhouse,chainalysis,Chainalysis
+greenhouse,fireblocks,Fireblocks
+greenhouse,alchemy,Alchemy
+greenhouse,circle,Circle
+greenhouse,gemini,Gemini
+greenhouse,kraken,Kraken
+greenhouse,block,Block
+greenhouse,nerdwallet,NerdWallet
+greenhouse,wealthfront,Wealthfront
+greenhouse,betterment,Betterment
+greenhouse,marqeta,Marqeta
+greenhouse,current,Current
+greenhouse,pilot,Pilot
+greenhouse,ironclad,Ironclad
+greenhouse,gong,Gong
+greenhouse,amplitude,Amplitude
+greenhouse,mixpanel,Mixpanel
+greenhouse,segment,Segment
+greenhouse,fivetran,Fivetran
+greenhouse,dbtlabs,dbt Labs
+greenhouse,starburst,Starburst
+greenhouse,cockroachlabs,Cockroach Labs
+greenhouse,planetscale,PlanetScale
+greenhouse,neo4j,Neo4j
+greenhouse,timescale,Timescale
+greenhouse,clickhouse,ClickHouse
+greenhouse,redislabs,Redis
+greenhouse,pinecone,Pinecone
+greenhouse,weaviate,Weaviate
+greenhouse,temporaltechnologies,Temporal
+greenhouse,airbyte,Airbyte
+greenhouse,dagsterlabs,Dagster
+greenhouse,prefect,Prefect
+greenhouse,materialize,Materialize
+greenhouse,supabase,Supabase
+greenhouse,railway,Railway
+greenhouse,render,Render
+greenhouse,fly,Fly.io
+greenhouse,grafanalabs,Grafana Labs
+greenhouse,chronosphere,Chronosphere
+greenhouse,honeycomb,Honeycomb
+greenhouse,lacework,Lacework
+greenhouse,orca,Orca Security
+greenhouse,sysdig,Sysdig
+greenhouse,aquasecurity,Aqua Security
+greenhouse,cyberark,CyberArk
+greenhouse,varonis,Varonis
+greenhouse,forter,Forter
+greenhouse,transmitsecurity,Transmit Security
+greenhouse,yubico,Yubico
+greenhouse,1password,1Password
+greenhouse,duosecurity,Duo Security
+greenhouse,expel,Expel
+greenhouse,recordedfuture,Recorded Future
+greenhouse,greynoise,GreyNoise
+greenhouse,socure,Socure
+lever,plaid,Plaid
+lever,attentivemobile,Attentive
+lever,ramp,Ramp
+lever,mistral,Mistral AI
+lever,voleon,Voleon
+lever,spotify,Spotify
+lever,palantir,Palantir
+lever,nvidia,NVIDIA
+lever,leendo,Leendo
+lever,cohere,Cohere
+lever,brex,Brex
+lever,upstart,Upstart
+lever,twitch,Twitch
+lever,kojamo,Kojamo
+lever,gemini,Gemini
+lever,netlify,Netlify
+lever,zocdoc,Zocdoc
+lever,shieldai,Shield AI
+lever,swishlabs,Swish
+lever,welllabs,Well
+ashby,ashby,Ashby
+ashby,openai,OpenAI
+ashby,ramp,Ramp
+ashby,linear,Linear
+ashby,vercel,Vercel
+ashby,replicate,Replicate
+ashby,modal,Modal
+ashby,baseten,Baseten
+ashby,together,Together AI
+ashby,fal,Fal
+ashby,cartesia,Cartesia
+ashby,sierra,Sierra
+ashby,decagon,Decagon
+ashby,clay,Clay
+ashby,mercor,Mercor
+ashby,browserbase,Browserbase
+ashby,writer,Writer
+ashby,harvey,Harvey
+ashby,glean,Glean
+ashby,abridge,Abridge
+ashby,codeium,Codeium
+ashby,supabase,Supabase
+ashby,zed,Zed
+ashby,warp,Warp
+ashby,railway,Railway
+smartrecruiters,Visa,Visa
+smartrecruiters,Bosch,Bosch
+smartrecruiters,McAfee,McAfee
+smartrecruiters,Square,Block
+smartrecruiters,Ubisoft,Ubisoft
+smartrecruiters,WesternDigital,Western Digital
+recruitee,trivago,trivago
+recruitee,mollie,Mollie

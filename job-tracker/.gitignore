@@ -1,0 +1,4 @@
+# runtime DB / caches — CSV snapshots in data/ are the committed record
+data/*.db
+__pycache__/
+*.pyc

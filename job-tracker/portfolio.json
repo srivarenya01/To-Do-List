@@ -1,0 +1,43 @@
+{
+  "candidate": {
+    "name": "Varenya Sri Mudumba",
+    "email": "srivarenya@tamu.edu",
+    "portfolio": "https://srivarenya01.github.io",
+    "seeking": "Summer 2026 internships + new-grad roles in Security and Software Development",
+    "graduation": "M.S. Computer Science, Texas A&M (in progress)"
+  },
+  "_comment": "Matching is keyword/regex based. A job is a MATCH if its title (weighted) or description hits enough weighted terms and is not disqualified. Tune these lists over time.",
+  "role_title_patterns": [
+    "software engineer", "software development engineer", "sde",
+    "security engineer", "security researcher", "application security",
+    "product security", "offensive security", "detection engineer",
+    "cryptography", "cryptographic", "post[- ]quantum",
+    "machine learning engineer", "ml engineer", "ai engineer",
+    "systems engineer", "platform engineer", "backend engineer",
+    "infrastructure engineer", "site reliability", "sre",
+    "research engineer", "malware", "threat"
+  ],
+  "internship_patterns": [
+    "\\bintern\\b", "\\binternship\\b", "\\bco-?op\\b", "summer 2026",
+    "new[- ]?grad", "university grad", "early career", "early-career",
+    "entry[- ]level", "\\bnew graduate\\b"
+  ],
+  "skill_keywords": {
+    "high": ["rust", "post-quantum", "cryptography", "malware", "threat model",
+             "secure coding", "sast", "dast", "pki", "tls", "noise protocol",
+             "llm", "pytorch", "fine-tuning", "wasm", "grpc", "ebpf"],
+    "medium": ["c++", "golang", " go ", "python", "kubernetes", "docker",
+               "terraform", "ansible", "aws", "gcp", "linux", "oauth", "oidc",
+               "postgres", "redis", "opensearch", "prometheus", "grafana",
+               "react", "node.js", "distributed systems", "network security"]
+  },
+  "_disq_comment": "Title-only disqualifiers. She is a student seeking internships + new-grad roles, so senior/mid-level titles are excluded.",
+  "disqualifiers": [
+    "sales", "account executive", "recruiter", "marketing", "customer success",
+    "solutions consultant", "field engineer", "designer", "accountant",
+    "senior", "sr.", "sr ", "principal", "staff", "director", "vp ",
+    "vice president", "lead ", " ii", " iii", " iv", "manager", "head of",
+    "distinguished", "fellow"
+  ],
+  "match_threshold": 4
+}
